@@ -1,0 +1,4 @@
+.pio/
+build_log.txt
+build_error_detailed.txt
+.vscode/
